@@ -55,7 +55,7 @@ The bot scrapes and analyzes key performance metrics that are typically abnormal
 1. **Clone the repository:**
 
 ```bash
-git clone https://github.com/your-username/cs2-cheat-detector.git
+git clone https://github.com/rusherdv/cs-cheat-check.git
 cd cs2-cheat-detector
 ```
 
