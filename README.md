@@ -169,10 +169,6 @@ The bot uses a sophisticated weighted scoring algorithm where each metric contri
 - Use correct Steam profile URL format
 - Ensure the profile exists and is public
 
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
-
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
@@ -182,7 +178,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Rusher** - _Developer & Security Researcher_
 
 - Website: [rusher.net.ar](https://rusher.net.ar)
-- Telegram: [@rusher](https://t.me/rusher)
 
 ## 🙏 Acknowledgments
 
@@ -202,4 +197,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ⭐ If this project helped you, please consider giving it a star!
 
-**Made with ❤️ by Rusher** | [rusher.net.ar](https://rusher.net.ar)
+**Made by Rusher** | [rusher.net.ar](https://rusher.net.ar)
